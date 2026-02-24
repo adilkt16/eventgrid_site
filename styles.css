@@ -50,6 +50,16 @@ a {
   font-size: 1.3rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  border-radius: 8px;
 }
 
 .nav-actions {
@@ -321,7 +331,7 @@ a {
 
 @media (max-width: 900px) {
   .nav-actions {
-    justify-content: flex-end;
+    justify-content: center;
     width: 100%;
   }
 
@@ -338,17 +348,90 @@ a {
   .media-card {
     border-radius: 24px;
   }
+
+  /* ── Center all content below 900px ── */
+  .page-shell,
+  .nav,
+  .hero,
+  .hero-content,
+  .hero-media,
+  .features,
+  .spotlight,
+  .cta,
+  .cta-card,
+  .footer {
+    text-align: center;
+  }
+
+  .eyebrow,
+  .lead,
+  .hero h1,
+  .features h2,
+  .cta-card h2,
+  .cta-card p,
+  .smallprint,
+  .spotlight h2,
+  .spotlight p,
+  .spotlight li,
+  .feature-card,
+  .feature-card h3,
+  .feature-card p,
+  .stats,
+  .footer {
+    text-align: center;
+  }
+
+  .cta-row,
+  .stats,
+  .nav-actions,
+  .footer,
+  .footer-links {
+    justify-content: center;
+  }
+
+  img,
+  .media-card,
+  .badge {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .spotlight li {
+    padding-left: 0;
+  }
+
+  .spotlight li::before {
+    display: none;
+  }
+
+  .spotlight ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .logo {
+    text-align: center;
+  }
+
+  .feature-card {
+    text-align: center;
+  }
+
+  .hero-media {
+    justify-content: center;
+  }
 }
 
 @media (max-width: 600px) {
   .page-shell {
     padding: 32px 16px 60px;
-  }
-
-  .nav {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
   }
 
   .cta-card {
